@@ -26,10 +26,10 @@ NITO Academia is an AI-powered academic management platform integrating assignme
 
 Update this section with the actual technologies used in your project.
 
-- Frontend: [Your frontend technologies]
-- Backend: [Your backend technologies]
-- Database: [Your database]
-- AI/ML: [Your AI technologies]
+- Frontend: React.js
+- Backend: Node.js + Express.js
+- Database: MongoDB
+- AI/ML: NITO
 
 ## Installation
 
